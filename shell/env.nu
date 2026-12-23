@@ -135,6 +135,7 @@ def --env confirm [prompt: string = "Are you sure? [y/n]: "] {
 
 @category env
 def --env cmds [base: string = "", --all(-a), --pick(-p)] {
+
     # Remove help parameters from the commands to reduce noise.
     let all_cmds = help commands
     | where $all or ($it.command_type == "custom" and $it.category != "")

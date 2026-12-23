@@ -34,4 +34,3 @@ rex.action({
 		return res
 	end,
 })
-

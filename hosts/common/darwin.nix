@@ -13,6 +13,8 @@
     casks = [
       "ghostty"
       "google-chrome"
+
+      "anomalyco/tap/hex"
     ];
     brews = [ ];
   };

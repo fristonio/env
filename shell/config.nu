@@ -134,12 +134,17 @@ def create_right_prompt [] {
         $indicator ++= $"(ansi magenta)󱚔 (ansi reset)"
     }
 
-    let time = (date now | format date $"(ansi cyan)%d/%m(ansi reset) (ansi green)%H:%M:%S(ansi reset)")
+    let time = (
+        date now
+        | format date $"(ansi cyan)%d/%m(ansi reset) (ansi green)%H:%M:%S(ansi reset)"
+    )
     return $"($indicator) (ansi blue)[(ansi reset)($time)(ansi blue)](ansi reset)"
 }
 
 $env.PROMPT_COMMAND = {|| create_left_prompt }
-$env.PROMPT_COMMAND_RIGHT = {||}
+$env.PROMPT_COMMAND_RIGHT = {||
+
+}
 
 # FIXME: Terminal resize bug in prompt when using right prompt.
 # $env.PROMPT_COMMAND_RIGHT = {|| create_right_prompt }

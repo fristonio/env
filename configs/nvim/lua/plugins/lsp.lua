@@ -133,6 +133,7 @@ local servers = {
 		},
 	},
 
+	zls = {},
 	nushell = {},
 	nil_ls = {}, -- Nix language server.
 

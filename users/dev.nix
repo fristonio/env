@@ -13,7 +13,6 @@
     # Tooling
     inetutils
     iproute2
-    bridge-utils
     tshark
 
     tldr

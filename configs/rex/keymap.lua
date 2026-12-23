@@ -25,6 +25,11 @@ bind_key("shift+s", "pane.split", { direction = "up" })
 bind_key("v", "pane.split", { direction = "right" })
 bind_key("shift+v", "pane.split", { direction = "left" })
 
+bind_key("l", "pane.split", { direction = "right" })
+bind_key("h", "pane.split", { direction = "left" })
+bind_key("k", "pane.split", { direction = "up" })
+bind_key("j", "pane.split", { direction = "down" })
+
 -- Pane resizing
 bind_key("shift+h", "pane.resize", { direction = "left" })
 bind_key("shift+l", "pane.resize", { direction = "right" })

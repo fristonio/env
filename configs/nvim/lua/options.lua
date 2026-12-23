@@ -1,6 +1,9 @@
 -- Enable faster startup by caching compiled Lua modules
 vim.loader.enable()
 
+-- Disable dir.lua for now. We rely on snacks directory viewer which is much more feature complete.
+vim.g.loaded_nvim_dir_plugin = 1
+
 -- Unmap space in normal and visual mode.
 vim.keymap.set({ "n", "v" }, "<Space>", "<Nop>", { silent = true })
 
@@ -128,10 +131,10 @@ vim.g.editorconfig = true
 
 -- Configure ssh clipboard support.
 local function paste_from_register()
-  return {
-    vim.fn.split(vim.fn.getreg(""), "\n"),
-    vim.fn.getregtype(""),
-  }
+	return {
+		vim.fn.split(vim.fn.getreg(""), "\n"),
+		vim.fn.getregtype(""),
+	}
 end
 
 vim.g.clipboard = {
@@ -154,4 +157,3 @@ vim.g.clipboard = {
 	},
 }
 vim.opt.clipboard = "unnamedplus"
-

@@ -10,6 +10,7 @@ local set = vim.opt_local
 -- 	pattern = "*",
 -- 	command = "checktime",
 -- })
+vim.opt.autoread = false
 
 -- Set local settings for terminal buffers
 vim.api.nvim_create_autocmd("TermOpen", {
