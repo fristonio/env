@@ -17,11 +17,6 @@
 
     catppuccin.url = "github:catppuccin/nix/release-26.05";
     niri-flake.url = "github:sodiboo/niri-flake";
-
-    noctalia = {
-      url = "github:noctalia-dev/noctalia/legacy-v4";
-      inputs.nixpkgs.follows = "nixpkgs-unstable";
-    };
   };
 
   outputs =

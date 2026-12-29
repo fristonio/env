@@ -7,10 +7,6 @@
 
 {
 
-  imports = [
-    inputs.noctalia.nixosModules.default
-  ];
-
   services.xserver.enable = true;
 
   # Load nvidia driver for Xorg and wayland
@@ -67,7 +63,7 @@
     xwayland-satellite
     wlr-randr
 
-    inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
+    noctalia
 
     gparted
     parted
